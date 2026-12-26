@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vithyaa A – Portfolio</title>
+<meta name="description" content="Portfolio of Vithyaa A, an Information Technology student: projects, internships, skills and contact links.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f6fb;--ink:#14233f;--mute:#4d5b76;--line:#cbd5e8;--card:#fff;--blue:#2447c5;--bad:#fde4e4;--good:#dcf3e6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0e1628;--ink:#eaf0fc;--mute:#a7b4cf;--line:#2b3a5b;--card:#17223b;--blue:#8fa9ff;--bad:#4a2229;--good:#173d2e}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0e1628;--ink:#eaf0fc;--mute:#a7b4cf;--line:#2b3a5b;--card:#17223b;--blue:#8fa9ff;--bad:#4a2229;--good:#173d2e}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Figtree,system-ui,sans-serif}
+main{max-width:860px;margin:auto;padding:24px 22px 60px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15;margin:0}
+h1{font-size:clamp(3rem,11vw,5.5rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:1.9rem;margin-bottom:18px}h3{font-size:1.15rem}
+a{color:var(--blue)}nav{display:flex;flex-wrap:wrap;gap:20px}
+.hero{display:flex;flex-wrap:wrap;gap:32px;align-items:center;padding:56px 0}
+.hero>div{flex:1 1 300px}
+.msg{padding:14px 18px;border-radius:18px 18px 18px 4px;margin:12px 0;background:var(--bad)}
+.msg.ok{background:var(--good);margin-left:32px}.msg b{display:block}
+section{border-top:2px solid var(--line);padding:40px 0}
+article{margin-bottom:28px}small{color:var(--mute);font-size:.95rem}
+ul{padding-left:20px;margin:8px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.hero .chk{background:var(--card);border:3px solid var(--ink);border-radius:28px;padding:20px;box-shadow:10px 10px 0 var(--blue)}
+textarea{box-sizing:border-box;width:100%;font:inherit;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:12px;padding:10px}
+button{font:600 1rem Figtree,system-ui,sans-serif;background:var(--blue);color:var(--card);border:0;border-radius:99px;padding:10px 18px;margin:8px 0;cursor:pointer}
+nav{justify-content:center;background:var(--ink);border-radius:99px;padding:8px 18px}nav a{color:var(--bg)}
+h1{color:var(--blue);transform:rotate(-3deg);text-shadow:4px 4px 0 var(--line)}
+section{border:0}
+h2{display:inline-block;background:var(--ink);color:var(--bg);padding:6px 18px;border-radius:14px 14px 14px 0;transform:rotate(-1.5deg)}
+#projects article,#internships article{background:var(--card);border:2px solid var(--ink);border-radius:20px;padding:20px;transition:transform .2s,box-shadow .2s}
+#projects article:hover,#internships article:hover{transform:translate(-4px,-4px);box-shadow:8px 8px 0 var(--blue)}
+.chips span{display:inline-block;border:2px solid var(--ink);background:var(--card);border-radius:99px;padding:4px 14px;margin:5px;font-weight:600}
+.chips span:nth-child(even){transform:rotate(3deg)}.chips span:nth-child(odd){transform:rotate(-3deg)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><main>
+<nav><a href="#projects">Projects</a><a href="#internships">Internships</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<div class="hero">
+<div><h1>Vithyaa A</h1><p>Information Technology student at Velammal Institute of Technology, who enjoys using technology to solve everyday problems, such as spotting fraudulent messages.</p></div>
+<div class="chk"><h3>Is this message a scam?</h3>
+<textarea id="m" rows="3" aria-label="Message to check">You’ve won a prize! Share your OTP now to claim it.</textarea>
+<button id="go">Check message</button>
+<div id="out" class="msg" role="status">Press “Check message” to try it.</div>
+<small>A simple keyword demo for this page, not the machine learning model from my project.</small></div>
+</div>
+<section id="projects"><h2>Projects</h2>
+<article><h3>Scam Message Detection System</h3><small>Machine learning, text classification</small><ul><li>Analyses the text of incoming messages and classifies each one as scam or safe.</li><li>Uses text classification to identify wording common in fraudulent messages.</li><li>Helps users recognise suspicious messages early and stay safe online.</li></ul></article>
+<article><h3>Personal Portfolio Website</h3><small>HTML, CSS, JavaScript</small><ul><li>Showcases my projects, technical skills and achievements.</li><li>Adapts to screens from mobile phones to desktop monitors.</li><li>Organised into clear sections so details are quick to find.</li></ul></article></section>
+<section id="internships"><h2>Internships</h2>
+<article><h3>DBMS Intern, Zeptoware System Private Limited</h3><small>18 Jun 2026 to 18 Jul 2026</small><ul><li>Studied the relational model, keys and normalization.</li><li>Learned to use SQL to create, query and manage data.</li></ul></article>
+<article><h3>Intern, Codtech IT Solutions Pvt. Ltd.</h3><small>Jul 2025 to Aug 2025</small><ul><li>Gained hands-on experience in coding, problem solving and collaboration.</li><li>Strengthened technical skills through reviews and discussions.</li></ul></article></section>
+<section id="skills"><h2>Skills and certifications</h2><div class="grid">
+<div><h3>Technical skills</h3><p class="chips"><span>Python</span><span>SQL</span><span>JavaScript</span><span>DBMS</span><span>HTML</span><span>CSS</span><span>Responsive design</span></p></div>
+<div><h3>Certifications</h3><ul><li>OpenAI Generative AI for Developers, Infosys Springboard</li><li>Data Analysis with Python, IBM SkillsBuild</li><li>Data Visualisation, Tata (Forage)</li><li>Python for Beginners, Simplilearn</li></ul></div></div></section>
+<section id="education"><h2>Education</h2>
+<article><h3>B.Tech in Information Technology</h3>Velammal Institute of Technology, Ponneri<br><small>2023 to 2027, CGPA 9.39</small></article>
+<article><h3>Higher Secondary (12th)</h3>Montfort Matric Hr. Sec. School, Ariyalur<br><small>2022 to 2023, 90.3%</small></article>
+<article><h3>Secondary School (10th)</h3>Venus Matriculation School, Ariyalur<br><small>2020 to 2021</small></article></section>
+<section id="contact"><h2>Contact</h2><p>I’m open to entry-level roles in software development, data, database, web and AI.</p>
+<p><a href="mailto:vithyaa349@gmail.com">vithyaa349@gmail.com</a><br><a href="https://www.linkedin.com/in/vithyaa-anbazhagan-a2a074375/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a><br><a href="https://github.com/vithyaa-123" target="_blank" rel="noopener">GitHub profile</a></p></section>
+</main><script>
+go.onclick=()=>{const hit=(m.value.match(/\b(otp|prize|won|lottery|urgent|password|click|free|claim|kyc|blocked)\b/gi)||[]);
+out.className='msg'+(hit.length?'':' ok');
+out.textContent=hit.length?'Looks like a scam. Warning words: '+[...new Set(hit.map(w=>w.toLowerCase()))].join(', '):'No warning words found. Still check who sent it.'}
+</script></body></html>
